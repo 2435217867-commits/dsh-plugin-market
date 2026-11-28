@@ -1,0 +1,121 @@
+{
+  "format": 1,
+  "title": {
+    "en": "wshqaq's DSH plugin market",
+    "zh": "wshqaq 的 DSH 插件市场"
+  },
+  "description": {
+    "en": "Hand-picked DeepSeek Harness bundles, installable from the Discover tab of the Plugins page.",
+    "zh": "自己挑选的 DeepSeek Harness 组合包，可直接在插件页的「发现」标签里安装。"
+  },
+  "metadata": {
+    "categories": {
+      "documents": {
+        "title": {
+          "en": "Documents",
+          "zh": "文档处理"
+        }
+      },
+      "interface": {
+        "title": {
+          "en": "Interface",
+          "zh": "界面增强"
+        }
+      }
+    },
+    "labels": {
+      "verified": {
+        "title": {
+          "en": "Verified",
+          "zh": "已验证"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-doc",
+      "title": {
+        "en": "DSH Doc",
+        "zh": "文档智能"
+      },
+      "description": {
+        "en": "Local PDF, Office, image, and OCR document intelligence for DeepSeek Harness.",
+        "zh": "本地 PDF、Office、图片与 OCR 文档处理能力。"
+      },
+      "author": "Sqhao-O",
+      "homepage": "https://github.com/Sqhao-O/dsh-docs",
+      "repository": {
+        "url": "https://github.com/Sqhao-O/dsh-docs"
+      },
+      "metadata": {
+        "category": "documents",
+        "keywords": [
+          "pdf",
+          "docx",
+          "xlsx",
+          "pptx",
+          "ocr",
+          "documents"
+        ],
+        "labels": [
+          "verified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.3",
+          "publishTimestamp": 1795271675,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1795270466,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1786809718,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-token-badge",
+      "title": {
+        "en": "Token badge",
+        "zh": "Token 徽章"
+      },
+      "description": {
+        "en": "Token badge in the session title bar: usage of the current session and of all sessions today.",
+        "zh": "会话标题栏 Token 徽章：当前会话累计与今日全部会话消耗汇总。"
+      },
+      "metadata": {
+        "category": "interface",
+        "keywords": [
+          "token",
+          "usage",
+          "badge"
+        ],
+        "labels": [
+          "verified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1787714561,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    }
+  ]
+}
